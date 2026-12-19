@@ -1,5 +1,5 @@
 
-name: Deploy Kër Lem to GitHub Pages
+name: Deploy test-kerlem-3d to GitHub Pages
 
 on:
   push:
