@@ -48,7 +48,7 @@ export default defineConfig(() => {
     },
     export default defineConfig(() => {
   return {
-    base: '/ker-lem-3d/',
+    base: '/test-kerlem-3d/',
 
     // Garde ici tous tes paramètres existants :
     // plugins, optimizeDeps, resolve, server...
